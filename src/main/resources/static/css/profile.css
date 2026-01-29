@@ -1,0 +1,404 @@
+.profile-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h1 {
+    font-size: 3em;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.profile-info p {
+    color: #444;
+    margin: 10px 0;
+    font-size: 1.4em;
+    line-height: 1.6;
+}
+
+.profile-info a[href*="/friends"] {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.profile-info a[href*="/friends"]:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+.add-friend-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-friend-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.friend-status {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.friend-status.friend-best {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.friend-status.friend-regular {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.admin-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.admin-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-2px);
+}
+
+.btn-icon {
+    font-style: normal;
+    font-size: 1.2em;
+}
+
+.hashtag-filter {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.hashtag-filter h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.3em;
+}
+
+.hashtag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hashtag-link {
+    padding: 8px 16px;
+    background-color: #e9ecef;
+    border-radius: 20px;
+    color: #495057;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+.hashtag-link:hover {
+    background-color: #dee2e6;
+}
+
+.hashtag-link.selected {
+    background-color: #007bff;
+    color: white;
+}
+
+.currency-controls {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.currency-btn {
+    padding: 10px 20px;
+    border: 2px solid #007bff;
+    border-radius: 6px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.currency-btn:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.currency-btn.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.posts-section {
+    margin-top: 30px;
+}
+
+.posts-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.post-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.post-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.post-image-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.post-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-title {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.post-content {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.post-meta {
+    margin: 15px 0;
+    font-size: 1.2em;
+    color: #2c3e50;
+}
+
+.post-meta span {
+    display: block;
+    margin: 8px 0;
+}
+
+.post-amount {
+    font-weight: 600;
+    color: #28a745;
+    margin: 10px 0;
+}
+
+.visibility-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 1em;
+    margin: 10px 0;
+}
+
+.visibility-badge.public {
+    background-color: #28a745;
+    color: white;
+}
+
+.visibility-badge.friends {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.visibility-badge.best_friends {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.post-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.report-btn,
+.edit-btn,
+.delete-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.report-btn {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.report-btn:hover {
+    background-color: #e0a800;
+}
+
+.edit-btn {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #138496;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+.comment-section {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.comment-section input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.comment-section input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.comment-section button,
+button[onclick*="toggleComments"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.comment-section button:hover,
+button[onclick*="toggleComments"]:hover {
+    background-color: #0056b3;
+}
+
+.comments-list {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .profile-info h1 {
+        font-size: 2.5em;
+    }
+
+    .profile-info p {
+        font-size: 1.2em;
+    }
+
+    .post-actions {
+        flex-direction: column;
+    }
+
+    .report-btn,
+    .edit-btn,
+    .delete-btn {
+        width: 100%;
+    }
+
+    .currency-controls {
+        flex-wrap: wrap;
+    }
+
+    .currency-btn {
+        flex: 1;
+        text-align: center;
+    }
+} 

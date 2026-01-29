@@ -1,0 +1,219 @@
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+main h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.add-friend-form {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid #dee2e6;
+}
+
+.add-friend-form h2 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.add-friend-form form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-friend-form input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.add-friend-form input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+
+.friend-section {
+    margin-bottom: 30px;
+}
+
+.friend-section h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.friend-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.friend-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.friend-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.friend-item a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1em;
+}
+
+.friend-item a:hover {
+    color: #0056b3;
+}
+
+.friend-type-best,
+.friend-type-regular {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    margin-left: 10px;
+}
+
+.friend-type-best {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.friend-type-regular {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.friend-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.accept-button {
+    background-color: #28a745;
+    color: white;
+}
+
+.accept-button:hover {
+    background-color: #218838;
+}
+
+.reject-button {
+    background-color: #dc3545;
+    color: white;
+}
+
+.reject-button:hover {
+    background-color: #c82333;
+}
+
+.best-friend-button {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.best-friend-button:hover {
+    background-color: #e0a800;
+}
+
+.regular-friend-button {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.regular-friend-button:hover {
+    background-color: #138496;
+}
+
+.back-button {
+    background-color: #6c757d;
+    color: white;
+    margin-top: 20px;
+}
+
+.back-button:hover {
+    background-color: #5a6268;
+    color: white;
+}
+
+main > p {
+    text-align: center;
+    color: #6c757d;
+    font-size: 1.2em;
+    margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    main h1 {
+        font-size: 2em;
+    }
+
+    .add-friend-form form {
+        flex-direction: column;
+    }
+
+    .friend-item {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .friend-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .button {
+        width: 100%;
+        padding: 12px;
+        font-size: 1em;
+    }
+} 
